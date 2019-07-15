@@ -4,9 +4,20 @@
 
     [Reference](https://en.wikipedia.org/wiki/Remote_procedure_call)
 
+<br />
 
 - What are the implementations?
 
     Google: [gRPC](https://grpc.io/) together with [protocol buffer](https://developers.google.com/protocol-buffers/). I wrote this [piece](https://github.com/xuyuji9000/nodejs-playground/tree/master/grpc-playground) for play
 
-    Baidu: 
+    Baidu: [brpc](https://github.com/apache/incubator-brpc)
+
+    Alibaba: [dubbo](https://github.com/apache/dubbo)
+
+    Facebook: [fbthrift](https://github.com/facebook/fbthrift)
+
+<br />
+
+- When to use?
+
+    [REST(JSON) vs RPC(protobuf)](https://stackoverflow.com/questions/52409579/protocol-buffer-vs-json-when-to-choose-one-over-another)
